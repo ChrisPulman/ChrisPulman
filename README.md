@@ -37,6 +37,8 @@ My work focuses on bridging the gap between industrial control systems and moder
 
 To learn more about Reactive Extensions read the following online book [**Introduction To Rx**](https://introtorx.com/chapters/foreword).
 
+To learn more about ReactiveUI and Reactive development the following book can be purchased [**Mastering Reactive Development with C# and .NET**](https://www.amazon.co.uk/dp/B0HV9SXWYH)
+
 ---
 
 ## 🛠️ Technologies & Tools
