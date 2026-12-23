@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">Chris Pulman. Reactive .NET, from the factory floor to the user interface.</title>
+  <desc id="d">A marble diagram: PLC tags and MQTT messages flow through CombineLatest and arrive as one stream at the user interface.</desc>
+  <defs>
+    <clipPath id="in"><rect x="150" y="260" width="340" height="150"/></clipPath>
+    <clipPath id="out"><rect x="730" y="280" width="330" height="110"/></clipPath>
+    <g id="a"><circle cx="24" r="14" fill="#F6A821"/><circle cx="118" r="14" fill="#F6A821"/></g>
+    <g id="b"><circle cx="70" r="14" fill="#4FC3A1"/><circle cx="148" r="14" fill="#4FC3A1"/></g>
+    <g id="c">
+      <g id="m"><path d="M24-17a17 17 0 0 0 0 34z" fill="#F6A821"/><path d="M24-17a17 17 0 0 1 0 34z" fill="#4FC3A1"/></g>
+      <use href="#m" x="46"/><use href="#m" x="94"/>
+    </g>
+    <linearGradient id="fade"><stop stop-color="#0D2B33"/><stop offset="1" stop-color="#0D2B33" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fadeOut"><stop stop-color="#0D2B33" stop-opacity="0"/><stop offset="1" stop-color="#0D2B33"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif }
+    .flow { animation: flow 7s linear infinite }
+    @keyframes flow { from { transform: translateX(0) } to { transform: translateX(170px) } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none } }
+  </style>
+  <rect width="1200" height="440" rx="18" fill="#0D2B33"/>
+  <text x="60" y="122" font-size="88" font-weight="700" letter-spacing="-2" fill="#F4F7F5">Chris Pulman</text>
+  <text x="62" y="182" font-size="35" fill="#C9DAD8">Reactive .NET, from the factory floor to the user interface</text>
+
+  <g stroke="#4B6B72" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M150 295H490M150 375H490M730 335H1050"/>
+  </g>
+  <g font-size="26" font-weight="600" fill="#C9DAD8">
+    <text x="60" y="304">PLC</text>
+    <text x="60" y="384">MQTT</text>
+    <text x="1090" y="344">UI</text>
+  </g>
+  <g clip-path="url(#in)">
+    <g transform="translate(150 295)"><g class="flow"><use href="#a" x="-170"/><use href="#a"/><use href="#a" x="170"/></g></g>
+    <g transform="translate(150 375)"><g class="flow"><use href="#b" x="-170"/><use href="#b"/><use href="#b" x="170"/></g></g>
+  </g>
+  <g clip-path="url(#out)">
+    <g transform="translate(730 335)"><g class="flow"><use href="#c" x="-170"/><use href="#c"/><use href="#c" x="170"/></g></g>
+  </g>
+  <rect x="148" y="270" width="60" height="130" fill="url(#fade)"/>
+  <rect x="1000" y="310" width="66" height="50" fill="url(#fadeOut)"/>
+  <path d="M1040 335H1064M1056 325l12 10-12 10" stroke="#4B6B72" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="490" y="262" width="240" height="146" rx="12" fill="#F4F7F5"/>
+  <text x="610" y="344" font-size="28" font-weight="700" text-anchor="middle" fill="#0D2B33">CombineLatest</text>
+</svg>
