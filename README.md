@@ -1,271 +1,172 @@
-﻿<!-- Header Banner -->
 <div align="center">
-  
-# 👋 Hi, I'm Chris Pulman
 
-[![Microsoft MVP](https://img.shields.io/badge/Microsoft%20MVP-Developer%20Technologies%20%2F%20Internet%20of%20Things-blue?style=for-the-badge&logo=microsoft)](https://mvp.microsoft.com/en-US/mvp/profile/12585dbb-00c9-45f2-a038-c299db573de6)
+<img src="assets/hero.svg" width="100%" alt="Chris Pulman. Reactive .NET, from the factory floor to the user interface."/>
 
-[![.NET Foundation](https://img.shields.io/badge/.NET%20Foundation-Committee%20Member-purple?style=for-the-badge&logo=dotnet)](https://dotnetfoundation.org/)
+**[Microsoft MVP](https://mvp.microsoft.com/en-US/mvp/profile/12585dbb-00c9-45f2-a038-c299db573de6)** in Developer Technologies and Internet of Things &nbsp;·&nbsp; **[ReactiveUI](https://github.com/reactiveui)** core team<br/>
+**[.NET Foundation](https://dotnetfoundation.org/)** Projects Committee &nbsp;·&nbsp; **[OpenUK Honours List](https://openuk.uk/community/openuk-honours-lists/2025-honours-lists/)** 2025
 
-[![OpenUK Honours](https://img.shields.io/badge/OpenUK-Honours%20List-green?style=for-the-badge)]([https://openuk.uk/honours/](https://openuk.uk/community/openuk-honours-lists/2025-honours-lists/))
-
-**Senior Engineering Technologist | Reactive Programming Specialist | Open Source Contributor**
-
-*Building reactive, real-time C# solutions with SignalR, MQTT, and industrial PLC integrations*
-
-[![GitHub followers](https://img.shields.io/github/followers/ChrisPulman?style=social)](https://github.com/ChrisPulman)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/chrispulman/)
-[![Sponsor](https://img.shields.io/badge/-Sponsor-EA4AAA?style=flat&logo=github-sponsors)](https://github.com/sponsors/ChrisPulman)
+[![Read the book](https://img.shields.io/badge/Read_the_book-F6A821?style=for-the-badge)](https://www.amazon.co.uk/dp/B0HV9SXWYH)
+[![Sponsor my work](https://img.shields.io/badge/Sponsor_my_work-0D2B33?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChrisPulman)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0D2B33?style=for-the-badge)](https://www.linkedin.com/in/chrispulman/)
 
 </div>
 
----
+I'm a Senior Technologist at [AIC Solutions](https://www.aicsolutions.com/) in Reading, England. I connect industrial machines to modern .NET software, and I maintain many of the open source libraries that make it possible.
 
-## 🏆 About Me
-
-- 🎖️ [**Microsoft MVP**](https://mvp.microsoft.com/en-US/mvp/profile/12585dbb-00c9-45f2-a038-c299db573de6) in Developer Technologies
-- 🏛️ [**.NET Foundation**](https://dotnetfoundation.org/) Committee Member  
-- 🌟 [**OpenUK Honours**](https://openuk.uk/community/openuk-honours-lists/2025-honours-lists/) List Recognition 2025
-- 💼 Senior Technologist at [**AIC Solutions Ltd**](https://www.aicsolutions.com/)
-- 🔧 Specializing in **Reactive Extensions (Rx)** for .NET
-- 🏭 Industrial automation & PLC communication expert
-- 🌍 Based in Reading, England
-
-I'm passionate about creating elegant, testable, and reactive solutions for industrial and enterprise applications. 
-
-My work focuses on bridging the gap between industrial control systems and modern software architecture using Reactive Extensions.
-
-To learn more about Reactive Extensions read the following online book [**Introduction To Rx**](https://introtorx.com/chapters/foreword).
-
-To learn more about ReactiveUI and Reactive development the following book can be purchased [**Mastering Reactive Development with C# and .NET**](https://www.amazon.co.uk/dp/B0HV9SXWYH)
-
----
-
-## 🛠️ Technologies & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Reactive%20Extensions-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" alt="Rx"/>
-  <img src="https://img.shields.io/badge/WPF-0C54C2?style=for-the-badge&logo=windows&logoColor=white" alt="WPF"/>
-  <img src="https://img.shields.io/badge/MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="MAUI"/>
-  <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=for-the-badge" alt="Avalonia"/>
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
-  <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
-</p>
-
----
-
-## 🎯 Organization Involvement
+A PLC tag, an MQTT message and a button click are all values that arrive over time. Treat them the same way and industrial software becomes easier to write, test and trust. That idea runs through everything on this page.
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/reactiveui">
-        <img src="https://avatars.githubusercontent.com/u/2327577?s=100" width="80" alt="ReactiveUI"/>
-        <br/><strong>ReactiveUI</strong>
-      </a>
-      <br/><sub>Owner / Core Team Member</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/reactivemarbles">
-        <img src="https://avatars.githubusercontent.com/u/53657632?s=100" width="80" alt="Reactive Marbles"/>
-        <br/><strong>Reactive Marbles</strong>
-      </a>
-      <br/><sub>Owner / Core Team Member</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/dotnet-foundation">
-        <img src="https://avatars.githubusercontent.com/u/51926930?s=100" width="80" alt=".NET Foundation"/>
-        <br/><strong>.NET Foundation</strong>
-      </a>
-      <br/><sub>Projects Committee Member</sub>
-    </td>
+    <td align="center" valign="top" width="25%"><h3>13+ years</h3>building in the open on GitHub</td>
+    <td align="center" valign="top" width="25%"><h3>590M+</h3>NuGet downloads across ReactiveUI packages</td>
+    <td align="center" valign="top" width="25%"><h3>190+</h3>NuGet packages I own or co-own</td>
+    <td align="center" valign="top" width="25%"><h3>4,800+</h3>pull requests reviewed, and 1,300+ opened</td>
   </tr>
 </table>
 
----
+## My book
 
-## 📦 Featured Projects
+<a href="https://www.amazon.co.uk/dp/B0HV9SXWYH"><img src="assets/book.svg" width="100%" alt="Mastering Reactive Development with C# and .NET, by Chris Pulman. Get it on Amazon."/></a>
 
-### 🔗 ReactiveUI Ecosystem
-*Advanced MVVM framework for .NET - Contributor & Maintainer*
+**Move beyond theory and learn how reactive .NET systems are designed, tested, optimised and deployed.** This is a practical guide for .NET developers, software architects and industrial IoT engineers, whether you're new to reactive programming or already running ReactiveUI in production.
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**ReactiveUI**](https://github.com/reactiveui/ReactiveUI) | Functional reactive MVVM framework for all .NET platforms | ![Stars](https://img.shields.io/github/stars/reactiveui/ReactiveUI?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/ReactiveUI?style=flat-square) |
-| [**ReactiveUI.SourceGenerators**](https://github.com/reactiveui/ReactiveUI.SourceGenerators) | Functional reactive MVVM framework for all .NET platforms | ![Stars](https://img.shields.io/github/stars/reactiveui/ReactiveUI.SourceGenerators?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/ReactiveUI.SourceGenerators?style=flat-square) |
-| [**Refit**](https://github.com/reactiveui/refit) | Automatic type-safe REST library for .NET | ![Stars](https://img.shields.io/github/stars/reactiveui/refit?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/Refit?style=flat-square) |
-| [**Akavache**](https://github.com/reactiveui/Akavache) | Async, persistent key-value store | ![Stars](https://img.shields.io/github/stars/reactiveui/Akavache?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/Akavache?style=flat-square) |
-| [**Splat**](https://github.com/reactiveui/splat) | Cross-platform utilities & service location | ![Stars](https://img.shields.io/github/stars/reactiveui/splat?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/Splat?style=flat-square) |
-| [**ReactiveUI.Validation**](https://github.com/reactiveui/ReactiveUI.Validation) | Validation helpers for ReactiveUI apps | ![Stars](https://img.shields.io/github/stars/reactiveui/ReactiveUI.Validation?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/ReactiveUI.Validation?style=flat-square) |
-| [**Fusillade**](https://github.com/reactiveui/Fusillade) | Opinionated HTTP library for mobile | ![Stars](https://img.shields.io/github/stars/reactiveui/Fusillade?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/Fusillade?style=flat-square) |
-| [**punchclock**](https://github.com/reactiveui/punchclock) | The low-level scheduling and prioritization library | ![Stars](https://img.shields.io/github/stars/reactiveui/punchclock?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/punchclock?style=flat-square) |
-| [**Primitives**](https://github.com/reactiveui/Primitives) | High Speed Reactive Framework with Rx / R3 compatability for all .NET platforms | ![Stars](https://img.shields.io/github/stars/reactiveui/Primitives?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/ReactiveUI.Primitives?style=flat-square) |
-| [**ReactiveUI.Binding.SourceGenerators**](https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators) | You have a property. When it changes, something else needs to know. | ![Stars](https://img.shields.io/github/stars/reactiveui/ReactiveUI.Binding.SourceGenerators?style=flat-square) | ![Downloads](https://img.shields.io/nuget/dt/ReactiveUI.Binding.SourceGenerators?style=flat-square) |
-| [**ReactiveList**](https://github.com/reactiveui/ReactiveList) | Reactive list implementation | ![Stars](https://img.shields.io/github/stars/reactiveui/ReactiveList?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/ReactiveList?style=flat-square&label=downloads)](https://www.nuget.org/packages/ReactiveList) |
+- **Foundations:** model change over time with Rx.NET, and manage lifetimes and schedulers
+- **Applications:** ReactiveUI architecture, advanced MVVM, commands, validation and routing
+- **Data:** live collections with DynamicData, HTTP with Refit, and offline-first caching with Akavache
+- **Industry:** MQTT, serial and PLC integration, telemetry and live OT/IoT dashboards
+- **Production:** testing, diagnostics, performance, source generators, trimming and AOT
 
----
+It comes with hands-on labs and a [companion codebase](https://github.com/ChrisPulman/CSharpReactiveProgrammingBookExamples), including [FactoryScope](https://github.com/ChrisPulman/CSharpReactiveProgrammingBookExamples/blob/main/samples/FactoryScope/README.md), a complete factory monitoring application.
 
-### 💎 Reactive Marbles Projects
-*Incubator for Reactive Extensions projects with UI focus — Contributor & Maintainer*
+**[Get the book on Amazon](https://www.amazon.co.uk/dp/B0HV9SXWYH)** &nbsp;·&nbsp; **[Explore the code](https://github.com/ChrisPulman/CSharpReactiveProgrammingBookExamples)**
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**DynamicData**](https://github.com/reactivemarbles/DynamicData) | Reactive collections based on Rx.Net | ![Stars](https://img.shields.io/github/stars/reactivemarbles/DynamicData?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/DynamicData?style=flat-square&label=downloads)](https://www.nuget.org/packages/DynamicData) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | Navigation framework for ReactiveUI | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Microsoft.Extensions.Hosting for desktop apps | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.ReactiveUI.Wpf?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.Wpf) |
+## What are you building?
 
----
+| I want to… | Start with |
+|:--|:--|
+| Build a testable, cross-platform .NET app | [ReactiveUI](https://github.com/reactiveui/ReactiveUI) |
+| Call a REST API through a C# interface | [Refit](https://github.com/reactiveui/refit) |
+| Read and write PLC data from C# | [IoT-DriverCore](https://github.com/ChrisPulman/IoT-DriverCore) |
+| Stream device data over MQTT | [MQTTnet.Rx](https://github.com/ChrisPulman/MQTTnet.Rx) |
+| Add navigation and themed controls to a desktop app | [CrissCross](https://github.com/reactiveui/CrissCross) |
+| Give a coding agent lasting memory | [ReactiveMemory](https://github.com/ChrisPulman/ReactiveMemory.MCP.Server) |
 
-### 🏭 Industrial PLC Communication Libraries
-*Unified reactive drivers from [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore)*
+## ReactiveUI
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.S7PlcRx`](https://www.nuget.org/packages/IoT-Driver.S7PlcRx) | Siemens S7 PLC communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.S7PlcRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.S7PlcRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.ABPlcRx`](https://www.nuget.org/packages/IoT-Driver.ABPlcRx) | Allen-Bradley PLC communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.ABPlcRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.ABPlcRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.ModbusRx`](https://www.nuget.org/packages/IoT-Driver.ModbusRx) | Modbus TCP, UDP, RTU, and ASCII | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.ModbusRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.ModbusRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.TwinCATRx`](https://www.nuget.org/packages/IoT-Driver.TwinCATRx) | Beckhoff TwinCAT ADS communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.TwinCATRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.TwinCATRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.MitsubishiRx`](https://www.nuget.org/packages/IoT-Driver.MitsubishiRx) | Mitsubishi MELSEC PLC communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.MitsubishiRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.MitsubishiRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.OmronPlcRx`](https://www.nuget.org/packages/IoT-Driver.OmronPlcRx) | Omron FINS and serial PLC communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.OmronPlcRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.OmronPlcRx) |
-| [**IoT-DriverCore**](https://github.com/ChrisPulman/IoT-DriverCore) · [`IoT-Driver.SerialPortRx`](https://www.nuget.org/packages/IoT-Driver.SerialPortRx) | Reactive cross-platform serial communication | ![Stars](https://img.shields.io/github/stars/ChrisPulman/IoT-DriverCore?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/IoT-Driver.SerialPortRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/IoT-Driver.SerialPortRx) |
+I'm an owner and core team member of [ReactiveUI](https://github.com/reactiveui), a .NET Foundation project, and of its sister organisation [Reactive Marbles](https://github.com/reactivemarbles). These are some of the libraries I help maintain.
 
----
+| Project | What it gives you | Stars | Downloads |
+|:--|:--|:--|:--|
+| **[Refit](https://github.com/reactiveui/refit)** | Type-safe REST clients generated from C# interfaces | ![Refit stars](https://img.shields.io/github/stars/reactiveui/refit?style=flat-square&label=&color=0D2B33) | ![Refit downloads](https://img.shields.io/nuget/dt/Refit?style=flat-square&label=&color=2F9C7D) |
+| **[ReactiveUI](https://github.com/reactiveui/ReactiveUI)** | Functional reactive MVVM for every .NET UI platform | ![ReactiveUI stars](https://img.shields.io/github/stars/reactiveui/ReactiveUI?style=flat-square&label=&color=0D2B33) | ![ReactiveUI downloads](https://img.shields.io/nuget/dt/ReactiveUI?style=flat-square&label=&color=2F9C7D) |
+| **[Akavache](https://github.com/reactiveui/Akavache)** | An asynchronous, persistent key-value store for apps | ![Akavache stars](https://img.shields.io/github/stars/reactiveui/Akavache?style=flat-square&label=&color=0D2B33) | ![Akavache downloads](https://img.shields.io/nuget/dt/Akavache?style=flat-square&label=&color=2F9C7D) |
+| **[DynamicData](https://github.com/reactivemarbles/DynamicData)** | Reactive collections built on Rx.NET | ![DynamicData stars](https://img.shields.io/github/stars/reactivemarbles/DynamicData?style=flat-square&label=&color=0D2B33) | ![DynamicData downloads](https://img.shields.io/nuget/dt/DynamicData?style=flat-square&label=&color=2F9C7D) |
+| **[Splat](https://github.com/reactiveui/splat)** | Service location, logging and cross-platform utilities | ![Splat stars](https://img.shields.io/github/stars/reactiveui/splat?style=flat-square&label=&color=0D2B33) | ![Splat downloads](https://img.shields.io/nuget/dt/Splat?style=flat-square&label=&color=2F9C7D) |
+| **[Primitives](https://github.com/reactiveui/Primitives)** | A small, fast, AOT-friendly reactive core for .NET | ![Primitives stars](https://img.shields.io/github/stars/reactiveui/Primitives?style=flat-square&label=&color=0D2B33) | ![Primitives downloads](https://img.shields.io/nuget/dt/ReactiveUI.Primitives?style=flat-square&label=&color=2F9C7D) |
 
-### 📡 [MQTTnet.Rx](https://github.com/ChrisPulman/MQTTnet.Rx) Libraries
-*Reactive MQTTnet client, server, and industrial bridge extensions*
+<details>
+<summary><b>More from ReactiveUI</b></summary>
+<br/>
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Client: [`MQTTnet.Rx.Client`](https://www.nuget.org/packages/MQTTnet.Rx.Client) · [`MQTTnet.Rx.Client.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.Client.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Client?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.Client) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Client.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.Client.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Server: [`MQTTnet.Rx.Server`](https://www.nuget.org/packages/MQTTnet.Rx.Server) · [`MQTTnet.Rx.Server.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.Server.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Server?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.Server) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Server.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.Server.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Allen-Bradley: [`MQTTnet.Rx.ABPlc`](https://www.nuget.org/packages/MQTTnet.Rx.ABPlc) · [`MQTTnet.Rx.ABPlc.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.ABPlc.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.ABPlc?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.ABPlc) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.ABPlc.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.ABPlc.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Mitsubishi: [`MQTTnet.Rx.Mitsubishi`](https://www.nuget.org/packages/MQTTnet.Rx.Mitsubishi) · [`MQTTnet.Rx.Mitsubishi.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.Mitsubishi.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Mitsubishi?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.Mitsubishi) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Mitsubishi.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.Mitsubishi.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Modbus: [`MQTTnet.Rx.Modbus`](https://www.nuget.org/packages/MQTTnet.Rx.Modbus) · [`MQTTnet.Rx.Modbus.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.Modbus.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Modbus?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.Modbus) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.Modbus.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.Modbus.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Omron: [`MQTTnet.Rx.OmronPlc`](https://www.nuget.org/packages/MQTTnet.Rx.OmronPlc) · [`MQTTnet.Rx.OmronPlc.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.OmronPlc.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.OmronPlc?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.OmronPlc) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.OmronPlc.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.OmronPlc.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Siemens S7: [`MQTTnet.Rx.S7Plc`](https://www.nuget.org/packages/MQTTnet.Rx.S7Plc) · [`MQTTnet.Rx.S7Plc.Reactive`](https://www.nuget.org/packages/MQTTnet.Rx.S7Plc.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.S7Plc?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.S7Plc) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.S7Plc.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.Rx.S7Plc.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | Serial port: [`MQTTnet.Rx.SerialPort`](https://www.nuget.org/packages/MQTTnet.Rx.SerialPort) · [`MQTTnet.SerialPort.Reactive`](https://www.nuget.org/packages/MQTTnet.SerialPort.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.SerialPort?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.SerialPort) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.SerialPort.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.SerialPort.Reactive) |
-| [**MQTTnet.Rx**](https://github.com/ChrisPulman/MQTTnet.Rx) | TwinCAT: [`MQTTnet.Rx.TwinCAT`](https://www.nuget.org/packages/MQTTnet.Rx.TwinCAT) · [`MQTTnet.TwinCATRx.Reactive`](https://www.nuget.org/packages/MQTTnet.TwinCATRx.Reactive) | ![Stars](https://img.shields.io/github/stars/ChrisPulman/MQTTnet.Rx?style=flat-square) | [![Lean downloads](https://img.shields.io/nuget/dt/MQTTnet.Rx.TwinCAT?style=flat-square&label=lean)](https://www.nuget.org/packages/MQTTnet.Rx.TwinCAT) [![Reactive downloads](https://img.shields.io/nuget/dt/MQTTnet.TwinCATRx.Reactive?style=flat-square&label=reactive)](https://www.nuget.org/packages/MQTTnet.TwinCATRx.Reactive) |
+| Project | What it gives you |
+|:--|:--|
+| [ReactiveUI.SourceGenerators](https://github.com/reactiveui/ReactiveUI.SourceGenerators) | Generated reactive properties and commands, without the boilerplate |
+| [ReactiveUI.Validation](https://github.com/reactiveui/ReactiveUI.Validation) | Validation for ReactiveUI view models |
+| [ReactiveUI.Avalonia](https://github.com/reactiveui/ReactiveUI.Avalonia) | ReactiveUI for Avalonia |
+| [ReactiveUI.Uno](https://github.com/reactiveui/ReactiveUI.Uno) | ReactiveUI for the Uno Platform |
+| [Maui.Plugins.Popup](https://github.com/reactiveui/Maui.Plugins.Popup) | Reactive popups for .NET MAUI |
+| [Fusillade](https://github.com/reactiveui/Fusillade) | HTTP request prioritisation, de-duplication and caching |
+| [Punchclock](https://github.com/reactiveui/punchclock) | Priority-based queues for asynchronous work |
+| [ReactiveList](https://github.com/reactiveui/ReactiveList) | Thread-safe observable collections and live views |
+| [Sextant](https://github.com/reactiveui/Sextant) | View model based navigation |
+| [Splat.DI.SourceGenerator](https://github.com/reactiveui/Splat.DI.SourceGenerator) | Compile-time dependency injection for Splat |
+| [AspNetCore.SignalR.Client.Rx](https://github.com/reactiveui/AspNetCore.SignalR.Client.Rx) | SignalR hubs as observables |
 
----
+</details>
 
-### 🖥️ UI Libraries & Tools
+## Industrial IoT
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**Spectre.Console.Rx**](https://github.com/ChrisPulman/Spectre.Console.Rx) | Reactive extensions for Spectre.Console | ![Stars](https://img.shields.io/github/stars/ChrisPulman/Spectre.Console.Rx?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/Spectre.Console.Rx?style=flat-square&label=downloads)](https://www.nuget.org/packages/Spectre.Console.Rx) |
-| [**XamlLEDControl**](https://github.com/ChrisPulman/XamlLEDControl) | LED control for XAML applications | ![Stars](https://img.shields.io/github/stars/ChrisPulman/XamlLEDControl?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/XamlLEDControl.Wpf?style=flat-square&label=downloads)](https://www.nuget.org/packages/XamlLEDControl.Wpf) |
-| [**XamlConverters**](https://github.com/ChrisPulman/XamlConverters) | Collection of XAML value converters | ![Stars](https://img.shields.io/github/stars/ChrisPulman/XamlConverters?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Xaml.Converters?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Xaml.Converters) |
-| [**Localisation.WPF**](https://github.com/ChrisPulman/Localisation.WPF) | WPF localization library | ![Stars](https://img.shields.io/github/stars/ChrisPulman/Localisation.WPF?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/Localisation.WPF?style=flat-square&label=downloads)](https://www.nuget.org/packages/Localisation.WPF) |
-| [**AppBarButton.WPF**](https://github.com/ChrisPulman/AppBarButton.WPF) | AppBar buttons for WPF | ![Stars](https://img.shields.io/github/stars/ChrisPulman/AppBarButton.WPF?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/AppBarButton.WPF?style=flat-square&label=downloads)](https://www.nuget.org/packages/AppBarButton.WPF) |
-| [**BBCode.WPF**](https://github.com/ChrisPulman/BBCode.WPF) | BBCode parser for WPF | ![Stars](https://img.shields.io/github/stars/ChrisPulman/BBCode.WPF?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/BBCode.WPF?style=flat-square&label=downloads)](https://www.nuget.org/packages/BBCode.WPF) |
-| [**AnimationRx**](https://github.com/ChrisPulman/AnimationRx) | Reactive animations | ![Stars](https://img.shields.io/github/stars/ChrisPulman/AnimationRx?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/AnimationRx.Wpf?style=flat-square&label=downloads)](https://www.nuget.org/packages/AnimationRx.Wpf) |
-| [**HashTableRx**](https://github.com/ChrisPulman/HashTableRx) | Reactive hash table implementation | ![Stars](https://img.shields.io/github/stars/ChrisPulman/HashTableRx?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/HashTableRx?style=flat-square&label=downloads)](https://www.nuget.org/packages/HashTableRx) |
-| [**CP.AspNetCore.SignalR.Client.Rx**](https://github.com/ChrisPulman/CP.AspNetCore.SignalR.Client.Rx) | Reactive SignalR Client implementation | ![Stars](https://img.shields.io/github/stars/ChrisPulman/CP.AspNetCore.SignalR.Client.Rx?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.AspNetCore.SignalR.Client.Rx?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.AspNetCore.SignalR.Client.Rx) |
-| [**CP.ReactiveUI.Primitives.Windows**](https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows) | Composable Windows desktop primitives built on ReactiveUI.Primitives. | ![Stars](https://img.shields.io/github/stars/ChrisPulman/CP.ReactiveUI.Primitives.Windows?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.ReactiveUI.Primitives.Windows?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.ReactiveUI.Primitives.Windows) |
+**[IoT-DriverCore](https://github.com/ChrisPulman/IoT-DriverCore)** is one consistent, reactive way to talk to the controllers that run real factories. Subscribing to a Siemens PLC tag looks like this:
 
----
+```csharp
+using IRxS7 plc = S71500.Create("192.168.1.100", rack: 0, slot: 1, interval: 100);
 
-### 🔧 Developer Tools
+TagOperations.AddUpdateTagItem(plc, typeof(float), "Temperature", "DB1.DBD0");
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**ServiceInstaller**](https://github.com/ChrisPulman/ServiceInstaller) | Windows service installer | ![Stars](https://img.shields.io/github/stars/ChrisPulman/ServiceInstaller?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/ServiceInstaller?style=flat-square&label=downloads)](https://www.nuget.org/packages/ServiceInstaller) |
-| [**CP.Nuke.BuildTools**](https://github.com/ChrisPulman/CP.Nuke.BuildTools) | Nuke build tools collection | ![Stars](https://img.shields.io/github/stars/ChrisPulman/CP.Nuke.BuildTools?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Nuke.BuildTools?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Nuke.BuildTools) |
-| [**VS.Squirrel**](https://github.com/ChrisPulman/VS.Squirrel) | Visual Studio Squirrel add-in | ![Stars](https://img.shields.io/github/stars/ChrisPulman/VS.Squirrel?style=flat-square) | Visual Studio Marketplace |
-| [**Velopack.UI**](https://github.com/ChrisPulman/Velopack.UI) | UI for Clowd.Squirrel | ![Stars](https://img.shields.io/github/stars/ChrisPulman/Velopack.UI?style=flat-square) | Repository releases |
-| [**Auto.Squirrel**](https://github.com/ChrisPulman/Auto.Squirrel) | Squirrel.Windows package manager | ![Stars](https://img.shields.io/github/stars/ChrisPulman/Auto.Squirrel?style=flat-square) | Repository releases |
-| [**Visual Studio Codex**](https://github.com/ChrisPulman/VSCodexExtension) | Visual Studio Codex integration | ![Stars](https://img.shields.io/github/stars/ChrisPulman/VSCodexExtension?style=flat-square) | Visual Studio Marketplace |
+using var subscription = plc.Observe(new LogicalTagKey<float>("Temperature"))
+    .Where(value => value.HasValue)
+    .Subscribe(value => Console.WriteLine(value));
+```
 
----
+| Driver | Talks to |
+|:--|:--|
+| [S7PlcRx](https://www.nuget.org/packages/IoT-Driver.S7PlcRx) | Siemens S7-200, 300, 400, 1200 and 1500 |
+| [ABPlcRx](https://www.nuget.org/packages/IoT-Driver.ABPlcRx) | Allen-Bradley ControlLogix, CompactLogix, MicroLogix and PLC-5 |
+| [TwinCATRx](https://www.nuget.org/packages/IoT-Driver.TwinCATRx) | Beckhoff TwinCAT over ADS |
+| [MitsubishiRx](https://www.nuget.org/packages/IoT-Driver.MitsubishiRx) | Mitsubishi MELSEC over MC Protocol and SLMP |
+| [OmronPlcRx](https://www.nuget.org/packages/IoT-Driver.OmronPlcRx) | Omron over FINS, Host Link and Toolbus |
+| [ModbusRx](https://www.nuget.org/packages/IoT-Driver.ModbusRx) | Modbus TCP, UDP, RTU and ASCII |
+| [SerialPortRx](https://www.nuget.org/packages/IoT-Driver.SerialPortRx) | Serial devices, cross-platform |
 
-### 🤖 MCP Servers
-*Model Context Protocol servers for agent memory, orchestration, UI automation, and reactive .NET development*
+**[MQTTnet.Rx](https://github.com/ChrisPulman/MQTTnet.Rx)** takes that data further. It adds reactive clients, brokers and resilient connections to MQTTnet, with ready-made bridges for every driver above.
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**CodexComputerRun.MCP.Server**](https://github.com/ChrisPulman/CodexComputerRunMCPServer) | Windows desktop interaction server for Codex | ![Stars](https://img.shields.io/github/stars/ChrisPulman/CodexComputerRunMCPServer?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.CodexComputerRun.Mcp.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.CodexComputerRun.Mcp.Server) |
-| [**CrissCross.MCP.Server**](https://github.com/ChrisPulman/CrissCross.MCP.Server) | CrissCross guidance and project tooling server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/CrissCross.MCP.Server?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.MCP.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.MCP.Server) |
-| [**Reactive.Agentic.Loop.Engineer**](https://github.com/ChrisPulman/ReactiveAgenticLoopEngineer) | Persisted reactive agentic-loop engineering server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/ReactiveAgenticLoopEngineer?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Reactive.Agentic.Loop.Engineer.MCP.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Reactive.Agentic.Loop.Engineer.MCP.Server) |
-| [**Reactive MCP Server**](https://github.com/ChrisPulman/ReactiveMcp.Server) | Reactive Extensions guidance server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/ReactiveMcp.Server?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Reactive.Mcp.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Reactive.Mcp.Server) |
-| [**Reactive.Multi.Agent.MCP.Server**](https://github.com/ChrisPulman/Reactive.Multi.Agent.MCP.Server) | Durable multi-agent orchestration server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/Reactive.Multi.Agent.MCP.Server?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Reactive.Multi.Agent.MCP.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Reactive.Multi.Agent.MCP.Server) |
-| [**ReactiveMemory.MCP.Server**](https://github.com/ChrisPulman/ReactiveMemory.MCP.Server) | Durable local memory server for coding agents | ![Stars](https://img.shields.io/github/stars/ChrisPulman/ReactiveMemory.MCP.Server?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.ReactiveMemory.MCP.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.ReactiveMemory.MCP.Server) |
-| [**ReactiveUI MCP Server**](https://github.com/ChrisPulman/ReactiveUIMcp.Server) | ReactiveUI development guidance server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/ReactiveUIMcp.Server?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.ReactiveUI.Mcp.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.ReactiveUI.Mcp.Server) |
-| [**UIInspect.MCP**](https://github.com/ChrisPulman/UIInspect.MCP) | Windows UI Automation inspection server | ![Stars](https://img.shields.io/github/stars/ChrisPulman/UIInspect.MCP?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/UIInspect.MCP.Server?style=flat-square&label=downloads)](https://www.nuget.org/packages/UIInspect.MCP.Server) |
+## Desktop apps
 
----
+- **[CrissCross](https://github.com/reactiveui/CrissCross)** brings shared navigation, themed controls and live charts to ReactiveUI apps on WPF, Avalonia, .NET MAUI, WinUI and WinForms.
+- **[Extensions.Hosting](https://github.com/reactiveui/Extensions.Hosting)** runs desktop and mobile apps on the .NET Generic Host, with dependency injection, configuration, logging and plugins.
+- **[Velopack.UI](https://github.com/ChrisPulman/Velopack.UI)** is a desktop app for packaging, signing and publishing .NET installers.
+- **[Spectre.Console.Rx](https://github.com/ChrisPulman/Spectre.Console.Rx)** adds reactive extensions to Spectre.Console.
 
-## 📊 [CP.Extensions.Hosting](https://github.com/reactivemarbles/Extensions.Hosting) Suite
+<details>
+<summary><b>More controls, libraries and tools</b></summary>
+<br/>
 
-*Extension of Microsoft.Extensions.Hosting for desktop applications*
+| Project | What it gives you |
+|:--|:--|
+| [CP.ReactiveUI.Primitives.Windows](https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows) | Composable building blocks for Windows desktop features |
+| [AppLocalisation](https://github.com/ChrisPulman/AppLocalisation) | Runtime language switching for WPF and Avalonia |
+| [AnimationRx](https://github.com/ChrisPulman/AnimationRx) | Reactive animations for WPF and Avalonia |
+| [XamlConverters](https://github.com/ChrisPulman/XamlConverters) | Reusable value converters for WPF |
+| [XamlLEDControl](https://github.com/ChrisPulman/XamlLEDControl) | An LED indicator control for WPF and Avalonia |
+| [AppBarButton.WPF](https://github.com/ChrisPulman/AppBarButton.WPF) | App bar buttons for WPF |
+| [BBCode.WPF](https://github.com/ChrisPulman/BBCode.WPF) | BBCode rendering for WPF |
+| [RxProperty](https://github.com/ChrisPulman/RxProperty) | A reactive property based on ReactiveUI |
+| [HashTableRx](https://github.com/ChrisPulman/HashTableRx) | A reactive hash table |
+| [SocketRx](https://github.com/ChrisPulman/SocketRx) | Sockets as observables |
+| [ServiceInstaller](https://github.com/ChrisPulman/ServiceInstaller) | A service installer for Windows applications |
+| [CP.Nuke.BuildTools](https://github.com/ChrisPulman/CP.Nuke.BuildTools) | Helpers for NUKE builds |
+| [VS.CleanAndRebuild](https://github.com/ChrisPulman/VS.CleanAndRebuild) | Clean bin and obj folders, then rebuild, from Visual Studio |
+| [VS.Squirrel](https://github.com/ChrisPulman/VS.Squirrel) | Create Squirrel installers from Visual Studio |
+| [Auto.Squirrel](https://github.com/ChrisPulman/Auto.Squirrel) | A package manager for Squirrel.Windows |
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | WPF hosting — [`CP.Extensions.Hosting.Wpf`](https://www.nuget.org/packages/CP.Extensions.Hosting.Wpf) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.Wpf?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.Wpf) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | WinForms hosting — [`CP.Extensions.Hosting.WinForms`](https://www.nuget.org/packages/CP.Extensions.Hosting.WinForms) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.WinForms?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.WinForms) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | WinUI hosting — [`CP.Extensions.Hosting.WinUI`](https://www.nuget.org/packages/CP.Extensions.Hosting.WinUI) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.WinUI?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.WinUI) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | .NET MAUI hosting — [`CP.Extensions.Hosting.Maui`](https://www.nuget.org/packages/CP.Extensions.Hosting.Maui) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.Maui?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.Maui) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | ReactiveUI WPF hosting — [`CP.Extensions.Hosting.ReactiveUI.Wpf`](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.Wpf) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.ReactiveUI.Wpf?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.Wpf) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | ReactiveUI WinForms hosting — [`CP.Extensions.Hosting.ReactiveUI.WinForms`](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.WinForms) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.ReactiveUI.WinForms?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.WinForms) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | ReactiveUI WinUI hosting — [`CP.Extensions.Hosting.ReactiveUI.WinUI`](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.WinUI) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.ReactiveUI.WinUI?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.WinUI) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | ReactiveUI .NET MAUI hosting — [`CP.Extensions.Hosting.ReactiveUI.Maui`](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.Maui) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.ReactiveUI.Maui?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.ReactiveUI.Maui) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Single-instance application support — [`CP.Extensions.Hosting.SingleInstance`](https://www.nuget.org/packages/CP.Extensions.Hosting.SingleInstance) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.SingleInstance?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.SingleInstance) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Plugin hosting — [`CP.Extensions.Hosting.Plugins`](https://www.nuget.org/packages/CP.Extensions.Hosting.Plugins) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.Plugins?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.Plugins) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Plugin services — [`CP.Extensions.Hosting.PluginService`](https://www.nuget.org/packages/CP.Extensions.Hosting.PluginService) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.PluginService?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.PluginService) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Main UI thread services — [`CP.Extensions.Hosting.MainUIThread`](https://www.nuget.org/packages/CP.Extensions.Hosting.MainUIThread) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.MainUIThread?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.MainUIThread) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Identity with SQLite — [`CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite`](https://www.nuget.org/packages/CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite) |
-| [**Extensions.Hosting**](https://github.com/reactivemarbles/Extensions.Hosting) | Identity with SQL Server — [`CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer`](https://www.nuget.org/packages/CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/Extensions.Hosting?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer?style=flat-square&label=downloads)](https://www.nuget.org/packages/CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer) |
+</details>
 
----
+## AI tools for .NET developers
 
-## 📊 [CrissCross](https://github.com/reactivemarbles/CrissCross) Navigation Framework
+I build [Model Context Protocol](https://modelcontextprotocol.io/) servers in .NET, so coding agents can remember, coordinate and write better reactive code.
 
-*Multi-platform navigation framework for ReactiveUI*
+| Project | What it gives your agent |
+|:--|:--|
+| **[ReactiveMemory](https://github.com/ChrisPulman/ReactiveMemory.MCP.Server)** | Durable local memory across sessions |
+| **[Reactive.Multi.Agent](https://github.com/ChrisPulman/Reactive.Multi.Agent.MCP.Server)** | Orchestration for teams of specialist agents |
+| **[Reactive Agentic Loop Engineer](https://github.com/ChrisPulman/ReactiveAgenticLoopEngineer)** | Goal-bounded loops that can pause, resume and be audited |
+| **[ReactiveUI MCP](https://github.com/ChrisPulman/ReactiveUIMcp.Server)** | Guidance on ReactiveUI packages, platforms and code |
+| **[Reactive MCP](https://github.com/ChrisPulman/ReactiveMcp.Server)** | Rx.NET design, review and testing guidance |
+| **[CrissCross MCP](https://github.com/ChrisPulman/CrissCross.MCP.Server)** | CrissCross guidance and project tooling |
+| **[UIInspect](https://github.com/ChrisPulman/UIInspect.MCP)** | Consent-gated inspection of Windows app interfaces |
+| **[CodexComputerRun](https://github.com/ChrisPulman/CodexComputerRunMCPServer)** | Desktop control: screenshots, mouse, keyboard and windows |
 
-| Repository | Description | Stats | Downloads |
-|------------|-------------|-------|-----------|
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | Core navigation — [`CrissCross`](https://www.nuget.org/packages/CrissCross) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | WPF integration — [`CrissCross.WPF`](https://www.nuget.org/packages/CrissCross.WPF) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.WPF?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.WPF) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | WPF UI controls — [`CrissCross.WPF.UI`](https://www.nuget.org/packages/CrissCross.WPF.UI) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.WPF.UI?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.WPF.UI) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | WPF plotting — [`CrissCross.WPF.Plot`](https://www.nuget.org/packages/CrissCross.WPF.Plot) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.WPF.Plot?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.WPF.Plot) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | WPF WebView2 integration — [`CrissCross.WPF.WebView2`](https://www.nuget.org/packages/CrissCross.WPF.WebView2) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.WPF.WebView2?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.WPF.WebView2) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | WinForms integration — [`CrissCross.WinForms`](https://www.nuget.org/packages/CrissCross.WinForms) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.WinForms?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.WinForms) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | Avalonia integration — [`CrissCross.Avalonia`](https://www.nuget.org/packages/CrissCross.Avalonia) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.Avalonia?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.Avalonia) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | Avalonia UI controls — [`CrissCross.Avalonia.UI`](https://www.nuget.org/packages/CrissCross.Avalonia.UI) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.Avalonia.UI?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.Avalonia.UI) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | .NET MAUI integration — [`CrissCross.MAUI`](https://www.nuget.org/packages/CrissCross.MAUI) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.MAUI?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.MAUI) |
-| [**CrissCross**](https://github.com/reactivemarbles/CrissCross) | Xamarin.Forms integration — [`CrissCross.XamForms`](https://www.nuget.org/packages/CrissCross.XamForms) | ![Stars](https://img.shields.io/github/stars/reactivemarbles/CrissCross?style=flat-square) | [![Downloads](https://img.shields.io/nuget/dt/CrissCross.XamForms?style=flat-square&label=downloads)](https://www.nuget.org/packages/CrissCross.XamForms) |
+I also make **[VSCodex](https://github.com/ChrisPulman/VSCodexExtension)**, an extension that brings OpenAI Codex into Visual Studio.
 
----
+## Coming next
 
-## 📈 GitHub Stats
+Follow along while these take shape:
 
-<div align="center">
-  <a href="https://github.com/ChrisPulman?tab=followers">
-    <img src="https://img.shields.io/github/followers/ChrisPulman?style=for-the-badge&amp;logo=github&amp;label=followers" alt="GitHub followers"/>
-  </a>
-  <a href="https://github.com/sponsors/ChrisPulman">
-    <img src="https://img.shields.io/github/sponsors/ChrisPulman?style=for-the-badge&amp;logo=githubsponsors&amp;label=sponsors" alt="GitHub sponsors"/>
-  </a>
-</div>
+- **[ReactiveDB](https://github.com/ChrisPulman/ReactiveDB)** is a pure C# database with SQL, typed tables and queries you can subscribe to.
+- **[Reactive Presentation Foundation](https://github.com/reactiveui/ReactivePresentationFoundation)** runs WPF-style XAML and C# on Windows, Linux and macOS. It is a development preview.
 
----
+## Stay in touch
 
-## 💬 Let's Connect
+**[Follow me on GitHub](https://github.com/ChrisPulman)** for new releases, early previews and the work behind them. If one of these projects saves you time, a star helps other developers find it, and [sponsorship](https://github.com/sponsors/ChrisPulman) helps keep it maintained.
 
-<div align="center">
-
-I'm always interested in discussing reactive programming, industrial automation, or .NET development!
-
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:c.pulman@aicsolutions.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chrispulman/)
-[![MVP Profile](https://img.shields.io/badge/MVP-Profile-blue?style=for-the-badge&logo=microsoft&logoColor=white)](https://mvp.microsoft.com/en-US/mvp/profile/12585dbb-00c9-45f2-a038-c299db573de6)
-
-</div>
-
----
-
-<div align="center">
-  <sub>⭐ If you find my projects useful, consider giving them a star! Or consider a sponsership ⭐</sub>
-</div>
+I'm always glad to talk about reactive programming, industrial automation or .NET: [email me](mailto:c.pulman@aicsolutions.com) or find me on [LinkedIn](https://www.linkedin.com/in/chrispulman/). New to Rx? [Introduction to Rx.NET](https://introtorx.com/) is a free online book and a great place to begin.
