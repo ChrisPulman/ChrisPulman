@@ -1,46 +1,209 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
-  <title id="t">Chris Pulman. Reactive .NET, from the factory floor to the user interface.</title>
-  <desc id="d">A marble diagram: PLC tags and MQTT messages flow through CombineLatest and arrive as one stream at the user interface.</desc>
-  <defs>
-    <clipPath id="in"><rect x="150" y="260" width="340" height="150"/></clipPath>
-    <clipPath id="out"><rect x="730" y="280" width="330" height="110"/></clipPath>
-    <g id="a"><circle cx="24" r="14" fill="#F6A821"/><circle cx="118" r="14" fill="#F6A821"/></g>
-    <g id="b"><circle cx="70" r="14" fill="#4FC3A1"/><circle cx="148" r="14" fill="#4FC3A1"/></g>
-    <g id="c">
-      <g id="m"><path d="M24-17a17 17 0 0 0 0 34z" fill="#F6A821"/><path d="M24-17a17 17 0 0 1 0 34z" fill="#4FC3A1"/></g>
-      <use href="#m" x="46"/><use href="#m" x="94"/>
-    </g>
-    <linearGradient id="fade"><stop stop-color="#0D2B33"/><stop offset="1" stop-color="#0D2B33" stop-opacity="0"/></linearGradient>
-    <linearGradient id="fadeOut"><stop stop-color="#0D2B33" stop-opacity="0"/><stop offset="1" stop-color="#0D2B33"/></linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title description">
+  <title id="title">Chris Pulman — Reactive C# for IoT and industrial automation</title>
+  <desc id="description">An illustrated night shift. A robot welds on a production line. PLC readings from IoT-DriverCore and MQTT messages from MQTTnet.Rx converge in ReactiveUI.Primitives and update a ReactiveUI dashboard.</desc>
   <style>
-    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif }
-    .flow { animation: flow 7s linear infinite }
-    @keyframes flow { from { transform: translateX(0) } to { transform: translateX(170px) } }
-    @media (prefers-reduced-motion: reduce) { .flow { animation: none } }
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #efffff; font-weight: 600 }
+    .label { font-size: 20px; text-anchor: middle }
+    .small { font: bold 14px Consolas, monospace; letter-spacing: 1px; fill: #a5caca }
+    .wire { fill: none; stroke-linecap: round; stroke-linejoin: round }
+    .pulse { stroke-dasharray: 10 90; stroke-width: 5; animation: send 3s linear infinite }
+    .arc { animation: weld 4s infinite }
+    .sparks { transform-origin: 246px 321px; animation: scatter .65s ease-out infinite }
+    .tool { transform-origin: 146px 186px; animation: lift 4s infinite }
+    .belt { animation: roll 4s linear infinite }
+    .trace { animation: plot 8s linear infinite }
+    .lamp { animation: blink 2s ease-in-out infinite }
+    @keyframes send { to { stroke-dashoffset: -100 } }
+    @keyframes weld { 0%,12%,20%,42%,54%,65%,100% { opacity: 1 } 10%,18%,39%,50%,61% { opacity: .52 } 68%,97% { opacity: 0 } }
+    @keyframes scatter { from { transform: scale(.3); opacity: 1 } to { transform: scale(1.22); opacity: 0 } }
+    @keyframes lift { 0%,68%,100% { transform: rotate(0) } 80%,87% { transform: rotate(-12deg) } }
+    @keyframes roll { 0%,76% { transform: translateX(0) } 94%,100% { transform: translateX(96px) } }
+    @keyframes plot { to { transform: translateX(-216px) } }
+    @keyframes blink { 50% { opacity: .32 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
   </style>
-  <rect width="1200" height="440" rx="18" fill="#0D2B33"/>
-  <text x="60" y="122" font-size="88" font-weight="700" letter-spacing="-2" fill="#F4F7F5">Chris Pulman</text>
-  <text x="62" y="182" font-size="35" fill="#C9DAD8">Reactive .NET, from the factory floor to the user interface</text>
-
-  <g stroke="#4B6B72" stroke-width="3" fill="none" stroke-linecap="round">
-    <path d="M150 295H490M150 375H490M730 335H1050"/>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="440" rx="18"/></clipPath>
+    <clipPath id="line"><rect y="320" width="288" height="48"/></clipPath>
+    <clipPath id="plot"><rect x="870" y="238" width="262" height="88"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#041021"/><stop offset=".48" stop-color="#154255"/>
+      <stop offset=".72" stop-color="#32717a"/><stop offset="1" stop-color="#03101d"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".2" y2="1">
+      <stop stop-color="#83a0ae"/><stop offset=".1" stop-color="#334d63"/><stop offset=".52" stop-color="#142c43"/><stop offset="1" stop-color="#081120"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".9" y2=".4">
+      <stop stop-color="#fff0a0"/><stop offset=".22" stop-color="#ffb732"/><stop offset=".72" stop-color="#ef7018"/><stop offset="1" stop-color="#943113"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#183747"/><stop offset="1" stop-color="#030b17"/>
+    </linearGradient>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#39ffe2" stop-opacity=".48"/><stop offset="1" stop-color="#39ffe2" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shade">
+      <stop offset=".48" stop-color="#031220" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#031220" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffb458" stop-opacity=".87"/><stop offset="1" stop-color="#ff742f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fff"/><stop offset=".12" stop-color="#96ffff"/><stop offset=".38" stop-color="#22eaff" stop-opacity=".44"/><stop offset="1" stop-color="#12bddd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="windows" width="34" height="24" patternUnits="userSpaceOnUse">
+      <rect width="34" height="24" fill="#0b2332"/>
+      <path d="M2 4h27M2 10h27" stroke="#2b5060" stroke-width="4" stroke-dasharray="7 3"/>
+      <path d="M12 4h7" stroke="#d29051" stroke-width="4"/>
+    </pattern>
+    <pattern id="bridge" width="60" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 1h60L30 29 0 1v28h60" fill="none" stroke="#061525" stroke-width="4"/>
+    </pattern>
+    <pattern id="grid" width="32" height="22" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V22" stroke="#316074" fill="none"/>
+    </pattern>
+    <pattern id="loads" width="96" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0h96v48H0" fill="#091727"/>
+      <path d="M6 33V12l9-9h57l16 13v17" fill="url(#metal)" stroke="#89aabb" stroke-width="2"/>
+      <path d="M18 10h50l9 9H18z" fill="#071726"/>
+      <path d="M0 39h96" stroke="#feb546" stroke-width="5" stroke-dasharray="10 6"/>
+    </pattern>
+    <g id="stack">
+      <path d="M-13 0l5-148H8L13 0" fill="#132a3b"/>
+      <path d="M-8-148L-12 0M-11-125H11M-11-113H11" stroke="#986445" stroke-width="3"/>
+      <path d="M-14-140H14M-14-89H14" stroke="#071928" stroke-width="6"/>
+      <circle cy="-150" r="3" fill="#ff7854" class="lamp"/>
+    </g>
+    <g id="joint">
+      <circle r="28" fill="url(#paint)" stroke="#361d17" stroke-width="3"/>
+      <circle r="21" fill="url(#metal)" stroke="#ffc366" stroke-width="2"/>
+      <circle r="15" fill="#071622" stroke="#8ea6af" stroke-width="3" stroke-dasharray="3 9"/>
+      <circle r="9" fill="url(#metal)"/>
+      <path d="M-4 0h8" stroke="#99c6cd" stroke-width="2"/>
+    </g>
+    <path id="plc" pathLength="100" d="M309 220H487L534 267H566"/>
+    <path id="mqtt" pathLength="100" d="M309 337H487L534 290H566"/>
+    <path id="output" pathLength="100" d="M655 278H853"/>
+    <g id="wave">
+      <path d="M0 52l16-4 9 6 14-30 12 14 15-7 11 21 14-6 11 15 19-43 8 11 10-18 11 22 13-6 14 28 18-12 11 13 10-4V89H0" fill="url(#area)"/>
+      <path d="M0 52l16-4 9 6 14-30 12 14 15-7 11 21 14-6 11 15 19-43 8 11 10-18 11 22 13-6 14 28 18-12 11 13 10-4" stroke="#52ffe2" stroke-width="3"/>
+      <path d="M0 70h22V56h30v14h48V45h12v25h36V57h31v13h37" stroke="#ffb341" stroke-width="2"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <!-- Night shift, looking through the gantry across the plant -->
+    <rect width="1200" height="440" fill="url(#sky)"/>
+    <ellipse cx="185" cy="270" rx="340" ry="183" fill="url(#haze)"/>
+    <ellipse cx="1090" cy="280" rx="290" ry="160" fill="url(#haze)"/>
+    <g opacity=".64">
+      <use href="#stack" transform="translate(50 320) scale(1.32)"/>
+      <use href="#stack" x="92" y="315"/>
+      <use href="#stack" x="724" y="342"/>
+      <use href="#stack" transform="translate(755 340) scale(.78)"/>
+      <use href="#stack" transform="translate(1170 319) scale(1.27)"/>
+      <path d="M0 251l90-39v39l99-39v39l87-39v69h100v-41h53v38h70v-23h90v51h83v-54l92-32v32l92-32v33h242v-42h102v170H0Z" fill="url(#windows)"/>
+      <path d="M0 286H1200M0 296H1200M636 329v-95q0-12 12-12h40q12 0 12 12v88" stroke="#091928" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M0 0h247L0 107ZM1200 0H953l247 107Z" fill="#040f1e"/>
+    <path d="M0 118L266 0M934 0l266 118" stroke="#426475" stroke-width="4"/>
+    <path d="M0 0h28v380H0zm1172 0h28v380h-28z" fill="#061221"/>
+    <path d="M0 150h282v30H0zm880 0h320v30H880z" fill="url(#bridge)"/>
+    <path d="M24 85h62M1114 85h62" stroke="#abffff" stroke-width="4"/>
+    <path d="M24 88h62l84 202H0ZM1114 88h62l24 202h-170Z" fill="#7aeaff" opacity=".08"/>
+    <path d="M0 356H1200V440H0Z" fill="url(#floor)"/>
+    <path d="M0 363H1200M0 383H1200M0 418H1200M0 422l300-66m-86 84 208-84m7 84 93-84m249 84-93-84m308 84-208-84m422 66-300-66" stroke="#416578" opacity=".44"/>
+    <ellipse cx="593" cy="288" rx="447" ry="205" fill="url(#shade)"/>
+    <!-- Masthead -->
+    <g text-anchor="middle">
+      <path d="M384 44h76m280 0h76" stroke="#62cece"/>
+      <text x="600" y="53" font-size="27" letter-spacing="5">CHRIS PULMAN</text>
+      <text x="600" y="113" font-size="46" letter-spacing="-1.2" style="font-weight:700"><tspan fill="#5bffe1">Reactive C#</tspan> for IoT and Industrial Automation</text>
+    </g>
+    <path d="M309 220h-18v-20h-42l-16 16" fill="none" stroke="#efb46a" stroke-width="3"/>
+    <!-- Articulated welder, feeder cable and indexed production line -->
+    <g clip-path="url(#line)"><g class="belt"><rect x="-96" width="384" height="48" fill="url(#loads)" transform="translate(0 320)"/></g></g>
+    <path d="M0 370H289v22H0" fill="#091525" stroke="#466479" stroke-width="3"/>
+    <path d="M0 381h280" stroke="#587683" stroke-dasharray="12 12" stroke-width="11"/>
+    <path d="M0 350h123v20H0M12 350v-26l15-24h60l17 24v26" fill="url(#metal)" stroke="#071425" stroke-width="4"/>
+    <path d="M24 320h67v13H24z" fill="url(#paint)"/>
+    <path d="M38 288Q2 215 111 170Q151 150 178 175" fill="none" stroke="#081424" stroke-width="10"/>
+    <path d="M38 288Q2 215 111 170Q151 150 178 175" fill="none" stroke="#638195" stroke-width="2"/>
+    <path d="M31 277l85-106 42 30-67 105z" fill="url(#paint)" stroke="#472715" stroke-width="4"/>
+    <path d="M57 271l56-71 16 13-51 75z" fill="#723713"/>
+    <path d="M63 270l54-68" stroke="#ffd678" stroke-width="5"/>
+    <use href="#joint" transform="translate(60 287) scale(1.25)"/>
+    <g class="tool">
+      <path d="M147 173Q201 125 246 229" fill="none" stroke="#07111c" stroke-width="9"/>
+      <path d="M141 204l20-39 90 61-13 29z" fill="url(#paint)" stroke="#492a1d" stroke-width="3"/>
+      <path d="M171 183l59 41-5 9-60-34z" fill="#ffce63"/>
+      <path d="M239 244l-7 34 24 5 8-40" fill="url(#metal)" stroke="#061326" stroke-width="3"/>
+      <path d="M244 279l-3 16 5 14" stroke="#101725" fill="none" stroke-width="13"/>
+      <path d="M246 305v15" stroke="#ffe7ac" stroke-width="6"/>
+      <use href="#joint" transform="translate(248 241) scale(.68)"/>
+    </g>
+    <use href="#joint" x="146" y="186"/>
+    <g class="arc">
+      <circle cx="246" cy="321" r="56" fill="url(#light)"/>
+      <path d="M179 321h134l-62 2-5 17-3-17Z" fill="white"/>
+      <g class="sparks" stroke="#ffd382" stroke-width="2.5">
+        <path d="M228 311l-23-16m10 22-40-7m60-9-8-21m38 28 15-19m-22 10 3-13m-65 49-9 4m90-25 15-6m-86-25-7-9m36 60-10 9"/>
+      </g>
+    </g>
+    <!-- PLC and radio signals -->
+    <g class="wire">
+      <path d="M290 313q16-16 32 0m-27 6q11-11 22 0m-16 6q5-5 10 0" stroke="#53ffda" stroke-width="3" class="lamp"/>
+      <g stroke-width="3">
+        <use href="#plc" stroke="#ffa735"/>
+        <use href="#mqtt" stroke="#23e5c7"/>
+        <use href="#output" stroke="#62dfff"/>
+      </g>
+      <g stroke="#fff">
+        <use href="#plc" class="pulse"/>
+        <use href="#mqtt" style="animation-delay:-1.5s" class="pulse"/>
+        <use href="#output" style="animation-duration:1.5s" class="pulse"/>
+      </g>
+      <circle cx="309" cy="220" r="8" stroke="#ffbf55" fill="#532918" stroke-width="4"/>
+      <circle cx="309" cy="337" r="8" stroke="#50ffda" fill="#024441" stroke-width="4"/>
+    </g>
+    <g class="label">
+      <text x="405" y="205" style="fill:#ffcd77">IoT-DriverCore</text>
+      <text x="405" y="322" style="fill:#63ffdf">MQTTnet.Rx</text>
+      <text x="405" y="245" class="small">PLC TAGS</text>
+      <text x="405" y="362" class="small">IoT MESSAGES</text>
+      <text x="756" y="263" style="fill:#91efff">ReactiveUI</text>
+    </g>
+    <!-- Processor -->
+    <g transform="translate(600 278)">
+      <circle r="142" fill="url(#light)" opacity=".46" class="lamp"/>
+      <g fill="none" stroke="#80fff5">
+        <circle r="89" stroke-dasharray="1 7" stroke-width="6"/>
+        <circle r="81" stroke-dasharray="40 87.23" stroke-width="2" transform="rotate(31)"/>
+        <path d="M-45-63h90M-45 63h90M-63-45v90M63-45v90" stroke-width="14" stroke-dasharray="5 7"/>
+      </g>
+      <rect x="-59" y="-59" width="118" height="118" rx="12" fill="url(#metal)" stroke="#92ffff" stroke-width="2"/>
+      <rect x="-50" y="-50" width="100" height="100" rx="7" fill="#061929" stroke="#327481"/>
+      <text y="8" text-anchor="middle" font-size="51" style="font-weight:700">C#</text>
+      <g class="wire" stroke-width="3">
+        <path d="M-31 22h13l12 8" stroke="#ffa735"/>
+        <path d="M-31 38h13l12-8h37" stroke="#50ffda"/>
+        <circle cx="-6" cy="30" r="4" fill="#efffff" class="lamp"/>
+      </g>
+      <text y="120" class="label" style="fill:#60ffe0;font-size:23px;font-weight:700">ReactiveUI.Primitives</text>
+    </g>
+    <!-- Operator station -->
+    <path d="M961 340h74l9 48h46l12 10H894l12-10h46z" fill="url(#metal)" stroke="#597584" stroke-width="2"/>
+    <rect x="837" y="171" width="322" height="194" rx="14" fill="#020c18" stroke="url(#metal)" stroke-width="9"/>
+    <rect x="853" y="187" width="290" height="159" rx="5" fill="#0c2639"/>
+    <text x="869" y="218" font-size="20">FactoryScope</text>
+    <circle cx="1066" cy="211" r="5" fill="#50ffe4" class="lamp"/>
+    <text x="1080" y="216" class="small">LIVE</text>
+    <rect x="870" y="238" width="262" height="88" fill="url(#grid)"/>
+    <g clip-path="url(#plot)" class="wire">
+      <g transform="translate(870 238)">
+        <g class="trace"><use href="#wave"/><use href="#wave" x="216"/><use href="#wave" x="432"/></g>
+      </g>
+    </g>
+    <path d="M982 355h32" stroke="#61fddd" stroke-width="3"/>
   </g>
-  <g font-size="26" font-weight="600" fill="#C9DAD8">
-    <text x="60" y="304">PLC</text>
-    <text x="60" y="384">MQTT</text>
-    <text x="1090" y="344">UI</text>
-  </g>
-  <g clip-path="url(#in)">
-    <g transform="translate(150 295)"><g class="flow"><use href="#a" x="-170"/><use href="#a"/><use href="#a" x="170"/></g></g>
-    <g transform="translate(150 375)"><g class="flow"><use href="#b" x="-170"/><use href="#b"/><use href="#b" x="170"/></g></g>
-  </g>
-  <g clip-path="url(#out)">
-    <g transform="translate(730 335)"><g class="flow"><use href="#c" x="-170"/><use href="#c"/><use href="#c" x="170"/></g></g>
-  </g>
-  <rect x="148" y="270" width="60" height="130" fill="url(#fade)"/>
-  <rect x="1000" y="310" width="66" height="50" fill="url(#fadeOut)"/>
-  <path d="M1040 335H1064M1056 325l12 10-12 10" stroke="#4B6B72" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <rect x="490" y="262" width="240" height="146" rx="12" fill="#F4F7F5"/>
-  <text x="610" y="344" font-size="28" font-weight="700" text-anchor="middle" fill="#0D2B33">CombineLatest</text>
 </svg>
