@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Chris Pulman. Reactive .NET, from the factory floor to the user interface."/>
+<img src="assets/hero.svg" width="100%" alt="Chris Pulman — Reactive C# for IoT and industrial automation. PLC and MQTT signals from a robotic production line flow through ReactiveUI.Primitives to a ReactiveUI dashboard."/>
 
 **[Microsoft MVP](https://mvp.microsoft.com/en-US/mvp/profile/12585dbb-00c9-45f2-a038-c299db573de6)** in Developer Technologies and Internet of Things &nbsp;·&nbsp; **[ReactiveUI](https://github.com/reactiveui)** core team<br/>
 **[.NET Foundation](https://dotnetfoundation.org/)** Projects Committee &nbsp;·&nbsp; **[OpenUK Honours List](https://openuk.uk/community/openuk-honours-lists/2025-honours-lists/)** 2025
